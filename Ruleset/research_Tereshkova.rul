@@ -15,14 +15,48 @@ research:
       - STR_INNIE_INTEL_UNUSUAL_ACTIVITY
     unlocks:
       - STR_SOS_TO_NAVY
+      - STR_AIR_FLEET_EXPANSION
 
   - name: STR_ONI_INITIAL_INVESTIGATION
     cost: 160
     points: 50
     dependencies:
       - STR_INNIE_INTEL_UNUSUAL_ACTIVITY
-    unlocks:
-      - STR_ALIEN_CONTAINMENT
+
+  - name: STR_ALIEN_CONTAINMENT
+    cost: 150
+    points: 40
+    dependencies:
+      - STR_SANGHEILI_MINOR_CORPSE
+      - STR_SANGHEILI_MAJOR_CORPSE
+      - STR_SANGHEILI_ULTRA_CORPSE
+      - STR_SANGHEILI_ZEALOT_CORPSE
+      - STR_SANGHEILI_SPECOPS_CORPSE
+      - STR_SANGHEILI_STEALTH_CORPSE
+      - STR_SANGHEILI_SHIPMASTER_CORPSE
+      - STR_SANGHEILI_FLEETMASTER_CORPSE
+      - STR_KIG_YAR_MINOR_CORPSE
+      - STR_KIG_YAR_MAJOR_CORPSE
+      - STR_KIG_YAR_SNIPER_CORPSE
+      - STR_UNGGOY_MINOR_CORPSE
+      - STR_UNGGOY_MAJOR_CORPSE
+      - STR_UNGGOY_HEAVY_CORPSE
+      - STR_UNGGOY_ULTRA_CORPSE
+      - STR_JIRALHANAE_MINOR_CORPSE
+      - STR_JIRALHANAE_MAJOR_CORPSE
+      - STR_JIRALHANAE_ULTRA_CORPSE
+      - STR_JIRALHANAE_STALKER_CORPSE
+      - STR_JIRALHANAE_CAPTAIN_MINOR_CORPSE
+      - STR_JIRALHANAE_CAPTAIN_MAJOR_CORPSE
+      - STR_JIRALHANAE_CAPTAIN_ULTRA_CORPSE
+      - STR_YANMEE_PUPA_CORPSE
+      - STR_YANMEE_MINOR_CORPSE
+      - STR_YANMEE_MAJOR_CORPSE
+      - STR_YANMEE_ULTRA_CORPSE
+      - STR_YANMEE_CAPTAIN_CORPSE
+      - STR_YANMEE_HIVEGUARD_CORPSE
+      - STR_HURAGOK_CORPSE
+      - STR_MGALEKGOLO_CORPSE
 
   - name: STR_ELITE_INTERROGATION
     cost: 160
@@ -67,6 +101,7 @@ research:
     unlocks:
       - STR_BRANCH_ARMY
       - STR_BRANCH_MARINES
+      - STR_BRANCH_ODST
       - STR_ONI_SUPPORT
     dependencies:
       - STR_SOS_TO_NAVY
@@ -130,7 +165,6 @@ research:
       - STR_BR55_RESEARCH
       - STR_M90_SHOTGUN_RESEARCH
       - STR_M7_SMG_RESEARCH
-      - STR_MARINE_BODY_ARMOR
       - STR_MARINE_TROOPS
 
   - name: STR_MA5B_RESEARCH
@@ -162,6 +196,27 @@ research:
     points: 50
     dependencies:
       - STR_BRANCH_MARINES
+
+  - name: STR_BRANCH_ODST
+    cost: 200
+    points: 60
+    dependencies:
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    unlocks:
+      - STR_M6CSOCOM_RESEARCH
+      - STR_M7S_SMG_RESEARCH
+
+  - name: STR_M6CSOCOM_RESEARCH
+    cost: 30
+    points: 20
+    dependencies:
+      - STR_BRANCH_ODST
+
+  - name: STR_M7S_SMG_RESEARCH
+    cost: 30
+    points: 20
+    dependencies:
+      - STR_BRANCH_ODST
 
   - name: STR_ONI_SUPPORT
     cost: 140
@@ -209,11 +264,11 @@ research:
     unlocks:
       - STR_ARTIFACT_SITE_MAPPING
 
-  - name: STR_ELITE_GENERAL_INTERROGATION
+  - name: STR_ELITE_COMMANDER_INVESTIGATION
     cost: 260
     points: 80
     dependencies:
-      - STR_SANGHEILI_FLEETMASTER
+      - STR_SANGHEILI_SHIPMASTER
     unlocks:
       - STR_CAPITAL_SHIP_INTEL
 
@@ -221,7 +276,7 @@ research:
     cost: 400
     points: 130
     dependencies:
-      - STR_ELITE_GENERAL_INTERROGATION
+      - STR_ELITE_COMMANDER_INVESTIGATION
     unlocks:
       - STR_OPERATION_GUILLOTINE
       - STR_CAS_CLASS_ASSAULT_CARRIER
@@ -244,6 +299,79 @@ research:
       - STR_ARTIFACT_SITE_MAPPING
       - STR_CAPITAL_SHIP_INTEL
 
+# Air Fleet (Tier 2: Baselard, Shortsword, Pelican | Tier 3: Nandao, Longsword, Albatross | Tier 4: Sabre)
+  - name: STR_AIR_FLEET_EXPANSION
+    cost: 100
+    points: 30
+    dependencies:
+      - STR_EARLY_WARNING_ARRAY
+    unlocks:
+      - STR_BASELARD_ACQUISITION
+      - STR_SHORTSWORD_ACQUISITION
+      - STR_PELICAN_ACQUISITION
+
+  - name: STR_BASELARD_ACQUISITION
+    cost: 160
+    points: 50
+    dependencies:
+      - STR_AIR_FLEET_EXPANSION
+    unlocks:
+      - STR_NANDAO_ACQUISITION
+
+  - name: STR_SHORTSWORD_ACQUISITION
+    cost: 180
+    points: 50
+    dependencies:
+      - STR_AIR_FLEET_EXPANSION
+    unlocks:
+      - STR_LONGSWORD_ACQUISITION
+
+  - name: STR_PELICAN_ACQUISITION
+    cost: 200
+    points: 60
+    dependencies:
+      - STR_AIR_FLEET_EXPANSION
+    unlocks:
+      - STR_ALBATROSS_ACQUISITION
+
+  - name: STR_NANDAO_ACQUISITION
+    cost: 300
+    points: 90
+    requires:
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    dependencies:
+      - STR_BASELARD_ACQUISITION
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    unlocks:
+      - STR_SABRE_ACQUISITION
+
+  - name: STR_SABRE_ACQUISITION
+    cost: 380
+    points: 120
+    requires:
+      - STR_ONI_SKUNKWORKS
+    dependencies:
+      - STR_NANDAO_ACQUISITION
+      - STR_ONI_SKUNKWORKS
+
+  - name: STR_LONGSWORD_ACQUISITION
+    cost: 280
+    points: 90
+    requires:
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    dependencies:
+      - STR_SHORTSWORD_ACQUISITION
+      - STR_REQUEST_FOR_REINFORCEMENTS
+
+  - name: STR_ALBATROSS_ACQUISITION
+    cost: 260
+    points: 80
+    requires:
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    dependencies:
+      - STR_PELICAN_ACQUISITION
+      - STR_REQUEST_FOR_REINFORCEMENTS
+
 # Enemies
   - name: STR_INNIE
     points: 50
@@ -260,10 +388,7 @@ research:
   - name: STR_YANMEE
     points: 50
     needItem: true
-  - name: STR_HUMAN_AUTOPSY
-    points: 50
-    needItem: true
-  - name: STR_SANGHEILI_AUTOPSY
+  - name: STR_JIRALHANAE
     points: 50
     needItem: true
 
@@ -290,6 +415,95 @@ research:
     points: 50
     needItem: true
 
+# Covenant Armors
+  - name: STR_SANGHEILI_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_ULTRA_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_ZEALOT_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_SPECOPS_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_STEALTH_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_SHIPMASTER_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_SANGHEILI_FLEETMASTER_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_UNGGOY_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_UNGGOY_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_UNGGOY_ULTRA_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_UNGGOY_HEAVY_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_KIGYAR_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_KIGYAR_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_KIGYAR_SNIPER_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_MGALEKGOLO_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_PUPA_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_ULTRA_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_CAPTAIN_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_YANMEE_HIVEGUARD_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_ULTRA_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_STALKER_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR
+    points: 50
+    needItem: true
+  - name: STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR
+    points: 50
+    needItem: true
+
 # Covenant Autopsies
 # Sangheili
   - name: STR_AUTOPSY_SANGHEILI
@@ -309,6 +523,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -316,6 +531,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_ULTRA_CORPSE
     cost: 180
     points: 50
@@ -323,6 +539,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_ZEALOT_CORPSE
     cost: 180
     points: 50
@@ -330,6 +547,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_SPECOPS_CORPSE
     cost: 180
     points: 50
@@ -337,6 +555,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_STEALTH_CORPSE
     cost: 180
     points: 50
@@ -344,6 +563,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_SHIPMASTER_CORPSE
     cost: 180
     points: 50
@@ -351,6 +571,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
   - name: STR_SANGHEILI_FLEETMASTER_CORPSE
     cost: 180
     points: 50
@@ -358,6 +579,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_SANGHEILI
+      - STR_ALIEN_CONTAINMENT
 
 # Kig-Yar
   - name: STR_AUTOPSY_KIG_YAR
@@ -372,6 +594,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_KIG_YAR
+      - STR_ALIEN_CONTAINMENT
   - name: STR_KIG_YAR_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -379,6 +602,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_KIG_YAR
+      - STR_ALIEN_CONTAINMENT
   - name: STR_KIG_YAR_SNIPER_CORPSE
     cost: 180
     points: 50
@@ -386,6 +610,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_KIG_YAR
+      - STR_ALIEN_CONTAINMENT
 
 # Unggoy
   - name: STR_AUTOPSY_UNGGOY
@@ -401,6 +626,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_UNGGOY
+      - STR_ALIEN_CONTAINMENT
   - name: STR_UNGGOY_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -408,6 +634,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_UNGGOY
+      - STR_ALIEN_CONTAINMENT
   - name: STR_UNGGOY_HEAVY_CORPSE
     cost: 180
     points: 50
@@ -415,6 +642,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_UNGGOY
+      - STR_ALIEN_CONTAINMENT
   - name: STR_UNGGOY_ULTRA_CORPSE
     cost: 180
     points: 50
@@ -422,6 +650,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_UNGGOY
+      - STR_ALIEN_CONTAINMENT
 
 # Jiralhanae
   - name: STR_AUTOPSY_JIRALHANAE
@@ -440,6 +669,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -447,6 +677,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_ULTRA_CORPSE
     cost: 180
     points: 50
@@ -454,6 +685,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_STALKER_CORPSE
     cost: 180
     points: 50
@@ -461,6 +693,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_CAPTAIN_MINOR_CORPSE
     cost: 180
     points: 50
@@ -468,6 +701,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_CAPTAIN_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -475,6 +709,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_JIRALHANAE_CAPTAIN_ULTRA_CORPSE
     cost: 180
     points: 50
@@ -482,6 +717,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_JIRALHANAE
+      - STR_ALIEN_CONTAINMENT
 
 # Yanmee
   - name: STR_AUTOPSY_YANMEE
@@ -491,6 +727,7 @@ research:
       - STR_YANMEE_MAJOR_CORPSE
       - STR_YANMEE_ULTRA_CORPSE
       - STR_YANMEE_CAPTAIN_CORPSE
+      - STR_YANMEE_HIVEGUARD_CORPSE
   - name: STR_YANMEE_PUPA_CORPSE
     cost: 180
     points: 50
@@ -498,6 +735,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_YANMEE_MINOR_CORPSE
     cost: 180
     points: 50
@@ -505,6 +743,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_YANMEE_MAJOR_CORPSE
     cost: 180
     points: 50
@@ -512,6 +751,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_YANMEE_ULTRA_CORPSE
     cost: 180
     points: 50
@@ -519,6 +759,7 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
   - name: STR_YANMEE_CAPTAIN_CORPSE
     cost: 180
     points: 50
@@ -526,7 +767,16 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
 
+  - name: STR_YANMEE_HIVEGUARD_CORPSE
+    cost: 180
+    points: 50
+    lookup: STR_YANMEE_AUTOPSY
+    needItem: true
+    unlocks:
+      - STR_AUTOPSY_YANMEE
+      - STR_ALIEN_CONTAINMENT
 # Huragok
   - name: STR_AUTOPSY_HURAGOK
     dependencies:
@@ -538,6 +788,19 @@ research:
     needItem: true
     unlocks:
       - STR_AUTOPSY_HURAGOK
+      - STR_ALIEN_CONTAINMENT
+
+# Mgalekgolo
+  - name: STR_AUTOPSY_MGALEKGOLO
+    dependencies:
+      - STR_MGALEKGOLO_CORPSE
+  - name: STR_MGALEKGOLO_CORPSE
+    cost: 180
+    points: 50
+    needItem: true
+    unlocks:
+      - STR_AUTOPSY_MGALEKGOLO
+      - STR_ALIEN_CONTAINMENT
 
 # Interrogations
   - name: STR_INSURRECTIONIST_MOVEMENT
@@ -560,7 +823,6 @@ research:
       - STR_SANGHEILI_SPECOPS
       - STR_SANGHEILI_STEALTH
       - STR_SANGHEILI_SHIPMASTER
-      - STR_SANGHEILI_FLEETMASTER
       - STR_KIG_YAR_MINOR
       - STR_KIG_YAR_MAJOR
       - STR_KIG_YAR_SNIPER
@@ -580,7 +842,9 @@ research:
       - STR_YANMEE_MAJOR
       - STR_YANMEE_ULTRA
       - STR_YANMEE_CAPTAIN
+      - STR_YANMEE_HIVEGUARD
       - STR_HURAGOK
+      - STR_MGALEKGOLO
 
 # Insurgents
   - name: STR_INSURGENT_LIGHT
@@ -674,15 +938,7 @@ research:
     lookup: STR_SANGHEILI
     unlocks:
       - STR_KNOW_YOUR_ENEMY
-  - name: STR_SANGHEILI_FLEETMASTER
-    cost: 192
-    points: 50
-    needItem: true
-    destroyItem: true
-    lookup: STR_SANGHEILI
-    unlocks:
-      - STR_KNOW_YOUR_ENEMY
-      - STR_ELITE_GENERAL_INTERROGATION
+      - STR_ELITE_COMMANDER_INVESTIGATION
 
 # Kig-Yar
   - name: STR_KIG_YAR_MINOR
@@ -750,6 +1006,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_MAJOR
@@ -757,6 +1014,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_ULTRA
@@ -764,6 +1022,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_STALKER
@@ -771,6 +1030,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_CAPTAIN_MINOR
@@ -778,6 +1038,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_CAPTAIN_MAJOR
@@ -785,6 +1046,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
   - name: STR_JIRALHANAE_CAPTAIN_ULTRA
@@ -792,6 +1054,7 @@ research:
     points: 50
     needItem: true
     destroyItem: true
+    lookup: STR_JIRALHANAE
     unlocks:
       - STR_KNOW_YOUR_ENEMY
 
@@ -876,6 +1139,22 @@ research:
       - STR_CCS_CLASS_BATTLECRUISER
       - STR_CPV_CLASS_HEAVY_DESTROYER
       - STR_CAS_CLASS_ASSAULT_CARRIER
+  - name: STR_YANMEE_HIVEGUARD
+    cost: 192
+    points: 50
+    needItem: true
+    destroyItem: true
+    lookup: STR_YANMEE
+    unlocks:
+      - STR_KNOW_YOUR_ENEMY
+    getOneFree:
+      - STR_SERAPH_FIGHTER
+      - STR_BANSHEE_FIGHTER
+      - STR_SPIRIT_DROPSHIP
+      - STR_SDV_CLASS_HEAVY_CORVETTE
+      - STR_CCS_CLASS_BATTLECRUISER
+      - STR_CPV_CLASS_HEAVY_DESTROYER
+      - STR_CAS_CLASS_ASSAULT_CARRIER
 
 # Huragok
   - name: STR_HURAGOK
@@ -915,4 +1194,14 @@ research:
       - STR_JIRALHANAE_STALKER_ARMOR
       - STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR
       - STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR
-      - STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR
+      - STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR
+
+# Mgalekgolo
+  - name: STR_MGALEKGOLO
+    cost: 192
+    points: 50
+    needItem: true
+    destroyItem: true
+    lookup: STR_MGALEKGOLO
+    unlocks:
+      - STR_KNOW_YOUR_ENEMY
