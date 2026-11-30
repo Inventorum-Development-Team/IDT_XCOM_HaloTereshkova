@@ -424,7 +424,7 @@ craftWeapons:
 #Magnetic Acceleration Cannon
   - type: STR_MAC_UC
     sprite: 300
-    sound: 4
+    sound: 14
     damage: 200
     shieldDamageModifier: 100
     range: 65
@@ -505,7 +505,7 @@ craftWeapons:
 #Missiles
   - type: STR_SHIVA_NUKE_UC
     sprite: 305
-    sound: 5
+    sound: 15
     damage: 400
     shieldDamageModifier: 60
     range: 60
@@ -520,7 +520,7 @@ craftWeapons:
 
   - type: STR_ARCHER_MISSILE_UC
     sprite: 306
-    sound: 5
+    sound: 15
     damage: 200
     shieldDamageModifier: 30
     range: 60
@@ -536,7 +536,7 @@ craftWeapons:
 
   - type: STR_MEDUSA_MISSILE_UC
     sprite: 307
-    sound: 5
+    sound: 15
     damage: 80
     shieldDamageModifier: 30
     range: 30
@@ -551,7 +551,7 @@ craftWeapons:
     projectileSpeed: 14
   - type: STR_ASGM10_MISSILE_UC
     sprite: 308
-    sound: 5
+    sound: 15
     damage: 200
     shieldDamageModifier: 40
     range: 30

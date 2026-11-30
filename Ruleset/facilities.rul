@@ -2,7 +2,7 @@ facilities:
   - delete: STR_HANGAR
   - delete: STR_SMALL_RADAR_SYSTEM
   - delete: STR_LARGE_RADAR_SYSTEM
-  - delete: STR_LASER_DEFENSES
+  - delete: STR_LASER_DEFENSES}
   - delete: STR_PLASMA_DEFENSES
   - delete: STR_GRAV_SHIELD
   - delete: STR_HYPER_WAVE_DECODER
@@ -12,6 +12,10 @@ facilities:
 
   - type: STR_ACCESS_LIFT
     connectorsDisabled: true
+
+  - type: STR_LASER_DEFENSES
+    connectorsDisabled: true
+    mapName: XBASE_04
 
   - type: STR_LIVING_QUARTERS
     buildTime: 10
