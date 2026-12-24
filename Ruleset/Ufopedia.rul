@@ -46,6 +46,260 @@ ufopaedia:
     text_width: 150
 
 ###################
+#### RESEARCH: UNITS, INTERROGATIONS, AUTOPSIES
+###################
+  - id: STR_INNIE
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    text: STR_INNIE_UFOPEDIA
+  - id: STR_SANGHEILI
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI
+    text: STR_SANGHEILI_UFOPEDIA
+  - id: STR_UNGGOY
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_UNGGOY
+    text: STR_UNGGOY_UFOPEDIA
+  - id: STR_KIG_YAR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_KIG_YAR
+    text: STR_KIG_YAR_UFOPEDIA
+  - id: STR_YANMEE
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE
+    text: STR_YANMEE_UFOPEDIA
+  - id: STR_JIRALHANAE
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE
+    text: STR_JIRALHANAE_UFOPEDIA
+  - id: STR_AUTOPSY_SANGHEILI
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_SANGHEILI
+    text: STR_AUTOPSY_SANGHEILI_UFOPEDIA
+  - id: STR_AUTOPSY_KIG_YAR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_KIG_YAR
+    text: STR_AUTOPSY_KIG_YAR_UFOPEDIA
+  - id: STR_AUTOPSY_UNGGOY
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_UNGGOY
+    text: STR_AUTOPSY_UNGGOY_UFOPEDIA
+  - id: STR_AUTOPSY_JIRALHANAE
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_JIRALHANAE
+    text: STR_AUTOPSY_JIRALHANAE_UFOPEDIA
+  - id: STR_AUTOPSY_YANMEE
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_YANMEE
+    text: STR_AUTOPSY_YANMEE_UFOPEDIA
+  - id: STR_AUTOPSY_HURAGOK
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_HURAGOK
+    text: STR_AUTOPSY_HURAGOK_UFOPEDIA
+  - id: STR_AUTOPSY_MGALEKGOLO
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_AUTOPSY_MGALEKGOLO
+    text: STR_AUTOPSY_MGALEKGOLO_UFOPEDIA
+  - id: STR_SANGHEILI_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_MINOR
+    text: STR_SANGHEILI_MINOR_UFOPEDIA
+  - id: STR_SANGHEILI_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_MAJOR
+    text: STR_SANGHEILI_MAJOR_UFOPEDIA
+  - id: STR_SANGHEILI_ULTRA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_ULTRA
+    text: STR_SANGHEILI_ULTRA_UFOPEDIA
+  - id: STR_SANGHEILI_ZEALOT
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_ZEALOT
+    text: STR_SANGHEILI_ZEALOT_UFOPEDIA
+  - id: STR_SANGHEILI_SPECOPS
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_SPECOPS
+    text: STR_SANGHEILI_SPECOPS_UFOPEDIA
+  - id: STR_SANGHEILI_STEALTH
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_STEALTH
+    text: STR_SANGHEILI_STEALTH_UFOPEDIA
+  - id: STR_SANGHEILI_SHIPMASTER
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_SANGHEILI_SHIPMASTER
+    text: STR_SANGHEILI_SHIPMASTER_UFOPEDIA
+  - id: STR_KIG_YAR_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_KIG_YAR_MINOR
+    text: STR_KIG_YAR_MINOR_UFOPEDIA
+  - id: STR_KIG_YAR_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_KIG_YAR_MAJOR
+    text: STR_KIG_YAR_MAJOR_UFOPEDIA
+  - id: STR_KIG_YAR_SNIPER
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_KIG_YAR_SNIPER
+    text: STR_KIG_YAR_SNIPER_UFOPEDIA
+  - id: STR_UNGGOY_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_UNGGOY_MINOR
+    text: STR_UNGGOY_MINOR_UFOPEDIA
+  - id: STR_UNGGOY_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_UNGGOY_MAJOR
+    text: STR_UNGGOY_MAJOR_UFOPEDIA
+  - id: STR_UNGGOY_HEAVY
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_UNGGOY_HEAVY
+    text: STR_UNGGOY_HEAVY_UFOPEDIA
+  - id: STR_UNGGOY_ULTRA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_UNGGOY_ULTRA
+    text: STR_UNGGOY_ULTRA_UFOPEDIA
+  - id: STR_JIRALHANAE_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_MINOR
+    text: STR_JIRALHANAE_MINOR_UFOPEDIA
+  - id: STR_JIRALHANAE_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_MAJOR
+    text: STR_JIRALHANAE_MAJOR_UFOPEDIA
+  - id: STR_JIRALHANAE_ULTRA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_ULTRA
+    text: STR_JIRALHANAE_ULTRA_UFOPEDIA
+  - id: STR_JIRALHANAE_STALKER
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_STALKER
+    text: STR_JIRALHANAE_STALKER_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_MINOR
+    text: STR_JIRALHANAE_CAPTAIN_MINOR_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_MAJOR
+    text: STR_JIRALHANAE_CAPTAIN_MAJOR_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_ULTRA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_ULTRA
+    text: STR_JIRALHANAE_CAPTAIN_ULTRA_UFOPEDIA
+  - id: STR_YANMEE_PUPA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_PUPA
+    text: STR_YANMEE_PUPA_UFOPEDIA
+  - id: STR_YANMEE_MINOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_MINOR
+    text: STR_YANMEE_MINOR_UFOPEDIA
+  - id: STR_YANMEE_MAJOR
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_MAJOR
+    text: STR_YANMEE_MAJOR_UFOPEDIA
+  - id: STR_YANMEE_ULTRA
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_ULTRA
+    text: STR_YANMEE_ULTRA_UFOPEDIA
+  - id: STR_YANMEE_CAPTAIN
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_CAPTAIN
+    text: STR_YANMEE_CAPTAIN_UFOPEDIA
+  - id: STR_YANMEE_HIVEGUARD
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_YANMEE_HIVEGUARD
+    text: STR_YANMEE_HIVEGUARD_UFOPEDIA
+  - id: STR_HURAGOK
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_HURAGOK
+    text: STR_HURAGOK_UFOPEDIA
+  - id: STR_MGALEKGOLO
+    type_id: 8
+    section: STR_UNIT_REPORTS
+    requires:
+      - STR_MGALEKGOLO
+    text: STR_MGALEKGOLO_UFOPEDIA
+
+###################
 #### TACTICS #####
 #################
   - id: STR_ODST_DROPPOD_TACTIC_REPORT
@@ -76,6 +330,286 @@ ufopaedia:
     text: STR_COVENANT_DROPSHIPS_TACTIC_REPORT_UFOPEDIA
     text_width: 290
     align_bottom: true
+
+###################
+#### STRATEGIC REPORTS
+###################
+  - id: STR_INNIE_INTEL_UNUSUAL_ACTIVITY
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_INNIE_INTEL_UNUSUAL_ACTIVITY
+    text: STR_INNIE_INTEL_UNUSUAL_ACTIVITY_UFOPEDIA
+  - id: STR_EARLY_WARNING_ARRAY
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_EARLY_WARNING_ARRAY
+    text: STR_EARLY_WARNING_ARRAY_UFOPEDIA
+  - id: STR_ONI_INITIAL_INVESTIGATION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ONI_INITIAL_INVESTIGATION
+    text: STR_ONI_INITIAL_INVESTIGATION_UFOPEDIA
+  - id: STR_ALIEN_CONTAINMENT
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ALIEN_CONTAINMENT
+    text: STR_ALIEN_CONTAINMENT_UFOPEDIA
+  - id: STR_ELITE_INTERROGATION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ELITE_INTERROGATION
+    text: STR_ELITE_INTERROGATION_UFOPEDIA
+  - id: STR_SOS_TO_NAVY
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_SOS_TO_NAVY
+    text: STR_SOS_TO_NAVY_UFOPEDIA
+  - id: STR_HEAVY_WEAPON_REQUEST
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_HEAVY_WEAPON_REQUEST
+    text: STR_HEAVY_WEAPON_REQUEST_UFOPEDIA
+  - id: STR_M41_SPNKR_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M41_SPNKR_RESEARCH
+    text: STR_M41_SPNKR_RESEARCH_UFOPEDIA
+  - id: STR_SR99_STANCHION_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_SR99_STANCHION_RESEARCH
+    text: STR_SR99_STANCHION_RESEARCH_UFOPEDIA
+  - id: STR_REQUEST_FOR_REINFORCEMENTS
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_REQUEST_FOR_REINFORCEMENTS
+    text: STR_REQUEST_FOR_REINFORCEMENTS_UFOPEDIA
+  - id: STR_BRANCH_ARMY
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_BRANCH_ARMY
+    text: STR_BRANCH_ARMY_UFOPEDIA
+  - id: STR_MA37_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_MA37_RESEARCH
+    text: STR_MA37_RESEARCH_UFOPEDIA
+  - id: STR_M392_DMR_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M392_DMR_RESEARCH
+    text: STR_M392_DMR_RESEARCH_UFOPEDIA
+  - id: STR_M45_SHOTGUN_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M45_SHOTGUN_RESEARCH
+    text: STR_M45_SHOTGUN_RESEARCH_UFOPEDIA
+  - id: STR_M6G_PISTOL_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M6G_PISTOL_RESEARCH
+    text: STR_M6G_PISTOL_RESEARCH_UFOPEDIA
+  - id: STR_M319_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M319_RESEARCH
+    text: STR_M319_RESEARCH_UFOPEDIA
+  - id: STR_ARMY_TROOPS
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ARMY_TROOPS
+    text: STR_ARMY_TROOPS_UFOPEDIA
+  - id: STR_BRANCH_MARINES
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_BRANCH_MARINES
+    text: STR_BRANCH_MARINES_UFOPEDIA
+  - id: STR_MA5B_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_MA5B_RESEARCH
+    text: STR_MA5B_RESEARCH_UFOPEDIA
+  - id: STR_BR55_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_BR55_RESEARCH
+    text: STR_BR55_RESEARCH_UFOPEDIA
+  - id: STR_M90_SHOTGUN_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M90_SHOTGUN_RESEARCH
+    text: STR_M90_SHOTGUN_RESEARCH_UFOPEDIA
+  - id: STR_M7_SMG_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M7_SMG_RESEARCH
+    text: STR_M7_SMG_RESEARCH_UFOPEDIA
+  - id: STR_MARINE_TROOPS
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_MARINE_TROOPS
+    text: STR_MARINE_TROOPS_UFOPEDIA
+  - id: STR_BRANCH_ODST
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_BRANCH_ODST
+    text: STR_BRANCH_ODST_UFOPEDIA
+  - id: STR_M6CSOCOM_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M6CSOCOM_RESEARCH
+    text: STR_M6CSOCOM_RESEARCH_UFOPEDIA
+  - id: STR_M7S_SMG_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_M7S_SMG_RESEARCH
+    text: STR_M7S_SMG_RESEARCH_UFOPEDIA
+  - id: STR_ONI_SUPPORT
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ONI_SUPPORT
+    text: STR_ONI_SUPPORT_UFOPEDIA
+  - id: STR_SPARTAN_THREE_ARRIVAL
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_SPARTAN_THREE_ARRIVAL
+    text: STR_SPARTAN_THREE_ARRIVAL_UFOPEDIA
+  - id: STR_ONI_SKUNKWORKS
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ONI_SKUNKWORKS
+    text: STR_ONI_SKUNKWORKS_UFOPEDIA
+  - id: STR_ARC70_RESEARCH
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ARC70_RESEARCH
+    text: STR_ARC70_RESEARCH_UFOPEDIA
+  - id: STR_ELITE_ZEALOT_INTERROGATION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ELITE_ZEALOT_INTERROGATION
+    text: STR_ELITE_ZEALOT_INTERROGATION_UFOPEDIA
+  - id: STR_ARTIFACT_HUNT
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ARTIFACT_HUNT
+    text: STR_ARTIFACT_HUNT_UFOPEDIA
+  - id: STR_ELITE_COMMANDER_INVESTIGATION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ELITE_COMMANDER_INVESTIGATION
+    text: STR_ELITE_COMMANDER_INVESTIGATION_UFOPEDIA
+  - id: STR_CAPITAL_SHIP_INTEL
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_CAPITAL_SHIP_INTEL
+    text: STR_CAPITAL_SHIP_INTEL_UFOPEDIA
+  - id: STR_ARTIFACT_SITE_MAPPING
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ARTIFACT_SITE_MAPPING
+    text: STR_ARTIFACT_SITE_MAPPING_UFOPEDIA
+  - id: STR_OPERATION_GUILLOTINE
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_OPERATION_GUILLOTINE
+    text: STR_OPERATION_GUILLOTINE_UFOPEDIA
+  - id: STR_AIR_FLEET_EXPANSION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_AIR_FLEET_EXPANSION
+    text: STR_AIR_FLEET_EXPANSION_UFOPEDIA
+  - id: STR_BASELARD_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_BASELARD_ACQUISITION
+    text: STR_BASELARD_ACQUISITION_UFOPEDIA
+  - id: STR_SHORTSWORD_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_SHORTSWORD_ACQUISITION
+    text: STR_SHORTSWORD_ACQUISITION_UFOPEDIA
+  - id: STR_PELICAN_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_PELICAN_ACQUISITION
+    text: STR_PELICAN_ACQUISITION_UFOPEDIA
+  - id: STR_NANDAO_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_NANDAO_ACQUISITION
+    text: STR_NANDAO_ACQUISITION_UFOPEDIA
+  - id: STR_SABRE_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_SABRE_ACQUISITION
+    text: STR_SABRE_ACQUISITION_UFOPEDIA
+  - id: STR_LONGSWORD_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_LONGSWORD_ACQUISITION
+    text: STR_LONGSWORD_ACQUISITION_UFOPEDIA
+  - id: STR_ALBATROSS_ACQUISITION
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_ALBATROSS_ACQUISITION
+    text: STR_ALBATROSS_ACQUISITION_UFOPEDIA
+  - id: STR_INSURRECTIONIST_MOVEMENT
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_INSURRECTIONIST_MOVEMENT
+    text: STR_INSURRECTIONIST_MOVEMENT_UFOPEDIA
+  - id: STR_KNOW_YOUR_ENEMY
+    type_id: 8
+    section: STR_STRATEGIC_REPORTS
+    requires:
+      - STR_KNOW_YOUR_ENEMY
+    text: STR_KNOW_YOUR_ENEMY_UFOPEDIA
 
 ###################
 #### ARMORS ######
@@ -552,6 +1086,226 @@ ufopaedia:
     type_id: 4
     section: STR_ALIEN_ARTIFACTS
     text: STR_JACKAL_SHIELD_GAUNTLET_UFOPEDIA
+###################
+#### RESEARCH: COVENANT ARMOR AND CRAFT
+###################
+  - id: STR_SANGHEILI_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_MINOR_ARMOR
+    text: STR_SANGHEILI_MINOR_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_MAJOR_ARMOR
+    text: STR_SANGHEILI_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_ULTRA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_ULTRA_ARMOR
+    text: STR_SANGHEILI_ULTRA_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_ZEALOT_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_ZEALOT_ARMOR
+    text: STR_SANGHEILI_ZEALOT_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_SPECOPS_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_SPECOPS_ARMOR
+    text: STR_SANGHEILI_SPECOPS_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_STEALTH_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_STEALTH_ARMOR
+    text: STR_SANGHEILI_STEALTH_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_SHIPMASTER_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_SHIPMASTER_ARMOR
+    text: STR_SANGHEILI_SHIPMASTER_ARMOR_UFOPEDIA
+  - id: STR_SANGHEILI_FLEETMASTER_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_SANGHEILI_FLEETMASTER_ARMOR
+    text: STR_SANGHEILI_FLEETMASTER_ARMOR_UFOPEDIA
+  - id: STR_UNGGOY_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_UNGGOY_MINOR_ARMOR
+    text: STR_UNGGOY_MINOR_ARMOR_UFOPEDIA
+  - id: STR_UNGGOY_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_UNGGOY_MAJOR_ARMOR
+    text: STR_UNGGOY_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_UNGGOY_ULTRA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_UNGGOY_ULTRA_ARMOR
+    text: STR_UNGGOY_ULTRA_ARMOR_UFOPEDIA
+  - id: STR_UNGGOY_HEAVY_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_UNGGOY_HEAVY_ARMOR
+    text: STR_UNGGOY_HEAVY_ARMOR_UFOPEDIA
+  - id: STR_KIG_YAR_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_KIG_YAR_MINOR_ARMOR
+    text: STR_KIG_YAR_MINOR_ARMOR_UFOPEDIA
+  - id: STR_KIG_YAR_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_KIG_YAR_MAJOR_ARMOR
+    text: STR_KIG_YAR_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_KIG_YAR_SNIPER_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_KIG_YAR_SNIPER_ARMOR
+    text: STR_KIG_YAR_SNIPER_ARMOR_UFOPEDIA
+  - id: STR_MGALEKGOLO_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_MGALEKGOLO_ARMOR
+    text: STR_MGALEKGOLO_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_PUPA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_PUPA_ARMOR
+    text: STR_YANMEE_PUPA_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_MINOR_ARMOR
+    text: STR_YANMEE_MINOR_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_MAJOR_ARMOR
+    text: STR_YANMEE_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_ULTRA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_ULTRA_ARMOR
+    text: STR_YANMEE_ULTRA_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_CAPTAIN_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_CAPTAIN_ARMOR
+    text: STR_YANMEE_CAPTAIN_ARMOR_UFOPEDIA
+  - id: STR_YANMEE_HIVEGUARD_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_YANMEE_HIVEGUARD_ARMOR
+    text: STR_YANMEE_HIVEGUARD_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_MINOR_ARMOR
+    text: STR_JIRALHANAE_MINOR_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_MAJOR_ARMOR
+    text: STR_JIRALHANAE_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_ULTRA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_ULTRA_ARMOR
+    text: STR_JIRALHANAE_ULTRA_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_STALKER_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_STALKER_ARMOR
+    text: STR_JIRALHANAE_STALKER_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR
+    text: STR_JIRALHANAE_CAPTAIN_MINOR_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR
+    text: STR_JIRALHANAE_CAPTAIN_MAJOR_ARMOR_UFOPEDIA
+  - id: STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR
+    type_id: 8
+    section: STR_ALIEN_ARTIFACTS
+    requires:
+      - STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR
+    text: STR_JIRALHANAE_CAPTAIN_ULTRA_ARMOR_UFOPEDIA
+  - id: STR_SERAPH_FIGHTER
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_SERAPH_FIGHTER
+    text: STR_SERAPH_FIGHTER_UFOPEDIA
+  - id: STR_BANSHEE_FIGHTER
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_BANSHEE_FIGHTER
+    text: STR_BANSHEE_FIGHTER_UFOPEDIA
+  - id: STR_SPIRIT_DROPSHIP
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_SPIRIT_DROPSHIP
+    text: STR_SPIRIT_DROPSHIP_UFOPEDIA
+  - id: STR_SDV_CLASS_HEAVY_CORVETTE
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_SDV_CLASS_HEAVY_CORVETTE
+    text: STR_SDV_CLASS_HEAVY_CORVETTE_UFOPEDIA
+  - id: STR_CPV_CLASS_HEAVY_DESTROYER
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_CPV_CLASS_HEAVY_DESTROYER
+    text: STR_CPV_CLASS_HEAVY_DESTROYER_UFOPEDIA
+  - id: STR_CCS_CLASS_BATTLECRUISER
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_CCS_CLASS_BATTLECRUISER
+    text: STR_CCS_CLASS_BATTLECRUISER_UFOPEDIA
+  - id: STR_CAS_CLASS_ASSAULT_CARRIER
+    type_id: 8
+    section: STR_UFOS
+    requires:
+      - STR_CAS_CLASS_ASSAULT_CARRIER
+    text: STR_CAS_CLASS_ASSAULT_CARRIER_UFOPEDIA
+
 ###############################
 ##### COVENANT WEAPONS #######
 ##############################
