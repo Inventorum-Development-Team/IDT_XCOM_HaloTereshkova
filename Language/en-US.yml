@@ -432,12 +432,16 @@ en-US:
   STR_SPIKER_UFOPEDIA: "This dual-bladed projectile weapon appears engineered for intimidation as much as performance. It launches high-mass metal spikes using a chemical or compressed-energy propellant system yet to be fully identified. Brutes favor it at short to medium range, where its spikes retain significant penetrating power. Captured units show varying craftsmanship, suggesting clan-based manufacturing differences. UNSC engineers note that the weapon's exposed heatsinks and redundant plating seem intentionally overbuilt, possibly reflecting Brute cultural preferences rather than tactical necessity."
 
   STR_BRUTE_SHOT: "Type-25 Brute Shot GL"
-  STR_BRUTE_SHOT_AMMO: "Type-25 Brute Shot Belt"
+  STR_BRUTE_SHOT_GRENADE_RACK: "Type-25 Brute Shot Belt"
   STR_BRUTE_SHOT_UFOPEDIA: "A heavy launcher wielded with ease only by Brutes. It fires explosive canisters that detonate on impact, with fragments often causing significant secondary injuries. The curved bayonet at the muzzle indicates that the weapon also doubles as a brutal melee implement. UNSC analysts believe the launcher operates on a hybrid propellant system that accelerates the projectile before triggering its charge. Recovered ammunition is unstable, and several containment accidents have occurred during study. The Brute Shot's true effective range and deployment doctrines remain speculative."
 
   STR_SKEWER: "Type-37 Skewer"
-  STR_SKEWER_AMMO: "Skewer Solid Rod"
+  STR_SKEWER_SPIKE: "Skewer Solid Rod"
   STR_SKEWER_UFOPEDIA: "A massive anti-material rifle used exclusively by high-ranking Brutes, basically an oversized Spiker. Only a handful of examples have been recovered. The weapon fires a single oversized metallic harpoon with extreme kinetic force, capable of piercing light vehicles and power armor. Despite its size, Brutes appear capable of cycling and firing it rapidly. UNSC R&D believes the Skewer relies on a magneto-accelerated launch system, though measurements are inconclusive due to energy bleedoff and shielding integrated into its frame. The weapon's sophistication contrasts sharply with typical Brute armaments, raising questions about its origin within the Covenant supply chain."
+  
+  STR_CONCUSSION_RIFLE: "Type-50 Concussion Rifle"
+  STR_CONCUSSION_RIFLE_BATTERY: "Type-50 Concussion Rifle Battery"
+  STR_CONCUSSION_RIFLE_UFOPEDIA: "WIP"
 
 
   STR_SPRINT_ITEM: "Sprint"
