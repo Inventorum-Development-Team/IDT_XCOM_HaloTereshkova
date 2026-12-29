@@ -444,7 +444,14 @@ en-US:
   STR_CONCUSSION_RIFLE_UFOPEDIA: "A powerful launcher that shoots explosive plasma bolts to medium distances. The ñlasm plasma bolts hit with strong force and splash on impact, making them lethal for lightly armored targets. The design appears to be ancient and restricted to high ranking Elite officers. It's theorized that each one is crafted by Sangheili artisans, not assembled on factory lines, as each one has subtle differences."
   STR_GRAVITY_HAMMER: "Type-2 Gravity Hammer "
   STR_GRAVITY_HAMMER_BATTERY: "T2 Gravity Battery"
-  STR_GRAVITY_HAMMER_UFOPEDIA: "Extremely powerful and heavy melee weapon, wielded exclusively by Brute high officers. It appears to be intrinsically linked to their culture and ethos, as it's both "
+  STR_SMASH: "Smash"
+  STR_GRAVITY_HAMMER_UFOPEDIA: "Extremely powerful and heavy melee weapon, wielded exclusively by Brute high officers. It appears to be intrinsically linked to their culture and ethos, as is used as a symbol of power and dominance."
+  STR_SPIKE_GRENADE: "Type-2 Antipersonnel Fragmentation Grenade"
+  STR_SPIKE_GRENADE_UFOPEDIA: "Crude by design and purpose, it detonates and propels superheated razor blades that embed with most surfaces, including energy shields. While its explosive charge isn't particularly intense, its lethal power lies on the gruesome injuries caused by the spikes. This artifact seems designed to maximize pain and suffering, instead of demolition purposes."
+  STR_INCENDIARY_GRENADE: "Type-3 A/A Incendiary Grenade"
+  STR_INCENDIARY_GRENADE_UFOPEDIA: "The Type-3 Antipersonnel/Antimaterial Incendiary Grenade uses a highly toxic chemical compound that liquifies itself upon contact with the atmosphere. Similar to thermite, the 'Firebomb' burns with extreme temperatures. Its effective range seems to be approximately 5 meters."
+  STR_ASSAULT_CANNON: "Assault Cannon"
+  STR_ASSAULT_CANNON_UFOPEDIA: "Based on the infantry-held Fuel Rod Gun, but upscaled to be wielded by the fearsome Hunters. It appears that each cannon is directly grafted into the limb of its user and contains its own internal ammo reserve, without any noticeable reloading method. It shots a very powerful bolt of incendiary gel that burns through armor and terrain with ease."
 
 
   STR_SPRINT_ITEM: "Sprint"
